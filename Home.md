@@ -23,7 +23,6 @@ In my case it is in 'D:\Program Files\nodejs' folder.
 
 [aws/images/install_aws_sdk_using_npm.png](aws/images/install_aws_sdk_using_npm.png)
 
-[[aws/images/install_aws_sdk_using_npm.png]]
 
 Run` node --version` and it should show output as` v8.9.4 `
 
