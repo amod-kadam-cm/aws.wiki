@@ -21,6 +21,8 @@ is installed.
 
 In my case it is in 'D:\Program Files\nodejs' folder. 
 
+[https://raw.githubusercontent.com/amod-kadam-cm/aws/master/images/install_aws_sdk_using_npm](https://raw.githubusercontent.com/amod-kadam-cm/aws/master/images/install_aws_sdk_using_npm)
+
 Run` node --version` and it should show output as` v8.9.4 `
 
 # Configure AWS SDK for Node.js
