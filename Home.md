@@ -40,7 +40,8 @@ Run` node --version` and it should show output as` v8.9.4 `
 
 `aws_secret_access_key = your_secret_key`
 
-
+# Reference Links
+* **AWS SDK for Node.js API Documentation ** - [https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/index.html](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/index.html)
 
 
 
