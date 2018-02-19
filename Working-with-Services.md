@@ -61,22 +61,14 @@ It can be overridden if required.
 # Calling Services Asynchronously 
 All requests made through SDK are asynchronous.
 
-1. Using Anonymous Callback function
+1. Using Anonymous Callback function.
 
 `function(error, data) {`
-
     `if (error) {`
-
         `// error handling code`
-
         `console.log(error);`
-
     `} else {`
-
-        `// data handling code`
-
+       `// data handling code`
         `console.log(data);`
-
     `}`
-
 `}`
