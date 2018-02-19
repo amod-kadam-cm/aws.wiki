@@ -13,3 +13,16 @@ Primary reference is [https://docs.aws.amazon.com/sdk-for-javascript/v2/develope
 
 `s3.createBucket(...)`
 
+## Passing Parameters
+Pass Parameters as JSON 
+`s3.getObject({Bucket: 'bucketName', Key: 'keyName'});`
+
+Pass parameters using 'params' parameter
+`var s3bucket = new AWS.S3({params: {Bucket: 'myBucket'}, apiVersion: '2006-03-01' });`
+
+`myBucket` is used a a default value in case caller does not pass it. 
+It can be overridden if required
+`var s3bucket = new AWS.S3({ params: {Bucket: 'myBucket'}, apiVersion: '2006-03-01' });
+s3bucket.getObject({Key: 'keyName'});
+// ...
+s3bucket.getObject({Bucket: 'myOtherBucket', Key: 'keyOtherName'});`
