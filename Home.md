@@ -19,9 +19,10 @@ This should download the node-v8.9.4-x64.msi on your local machine.
 If node.js installation completed successfully open node.js command prompt. This should take to the directory where node.js
 is installed.
 
-In my case it is in 'D:\Program Files\nodejs' folder. 
+In my case it is in `D:\Program Files\nodejs` folder. 
 
-[aws/images/install_aws_sdk_using_npm.png](aws/images/install_aws_sdk_using_npm.png)
+
+[[https://github.com/amod-kadam-cm/aws/blob/master/images/install_aws_sdk_using_npm.png]]
 
 
 Run` node --version` and it should show output as` v8.9.4 `
