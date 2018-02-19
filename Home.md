@@ -48,6 +48,10 @@ Run s3sample.js as
 
 `node s3sample.js` [aws/s3sample.js](aws/s3sample.js)
 
+In another example we will understand how to use **shared credentials file** 
+
+Run s3sharedcreds.js [aws/s3/s3sample.js](aws/s3/s3sample.js)
+
 # Reference Links
 * AWS SDK for Node.js API Documentation - [https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/index.html](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/index.html)
 
