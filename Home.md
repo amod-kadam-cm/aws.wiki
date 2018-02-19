@@ -117,33 +117,48 @@ In Node.js, you can set the maximum number of connections per origin. If maxSock
 
 This lets you set an upper bound on the number of concurrent requests to a given origin at a time.
 
-
 `var AWS = require('aws-sdk');`
+
 `var https = require('https');`
+
 `var agent = new https.Agent({`
+
    `maxSockets: 25`
+
 `});`
 
+
 `AWS.config.update({`
+
    `httpOptions:{`
+
       `agent: agent`
+
    `}`
 `});`
 
 The same can be done per service.
 
-var AWS = require('aws-sdk');
-var https = require('https');
-var agent = new https.Agent({
-   maxSockets: 25
-});
+`var AWS = require('aws-sdk');`
+
+`var https = require('https');`
+
+`var agent = new https.Agent({`
+   `maxSockets: 25`
+`});`
 
 `var dynamodb = new AWS.DynamoDB({`
+
    `apiVersion: '2012-08-10'`
+
    `httpOptions:{`
+
       `agent: agent`
+
    `}`
+
 `});`
+
 
 # Reference Links
 * AWS SDK for Node.js API Documentation - [https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/index.html](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/index.html)
