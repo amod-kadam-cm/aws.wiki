@@ -50,9 +50,9 @@ Run s3sample.js as
 
 In another example we will understand how to use **profiles ** 
 
-Run s3profiles.js 
+Run `s3profiles.js `
 
-Using profiles
+## Using profiles
 
 You can keep your AWS credentials data in a shared file used by SDKs and the command line interface. The SDK for JavaScript automatically searches the shared credentials file for credentials when loading. Where you keep the shared credentials file depends on your operating system:
 
