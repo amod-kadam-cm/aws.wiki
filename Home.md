@@ -94,6 +94,18 @@ Run node `s3config.js`
 ## Using API Versions
 By default AWS client will use latest version. 
 
+`var dynamodb = new AWS.DynamoDB({apiVersion: '2011-12-05'});`
+
+`AWS.config.apiVersions = {`
+
+`dynamodb: '2011-12-05',`
+
+`ec2: '2013-02-01',`
+
+`redshift: 'latest'Best Practices for Managing AWS Access Keys`
+
+`};`
+
 So it is better to lock your client to specific version of API in PRODUCTION to avoid any surprises due to changes in the API.
 
 For further details refer [https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/locking-api-versions.html](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/locking-api-versions.html)
