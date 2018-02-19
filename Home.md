@@ -93,6 +93,7 @@ Run node `s3config.js`
 
 ## Using API Versions
 By default AWS client will use latest version. 
+So it is better to lock your client to specific version of API in PRODUCTION to avoid any surprises due to changes in the API.
 
 `var dynamodb = new AWS.DynamoDB({apiVersion: '2011-12-05'});`
 
@@ -106,9 +107,43 @@ By default AWS client will use latest version.
 
 `};`
 
-So it is better to lock your client to specific version of API in PRODUCTION to avoid any surprises due to changes in the API.
+
+
 
 For further details refer [https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/locking-api-versions.html](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/locking-api-versions.html)
+
+# Configuring Max Connections
+In Node.js, you can set the maximum number of connections per origin. If maxSockets is set, the low-level HTTP client queues requests and assigns them to sockets as they become available.
+
+This lets you set an upper bound on the number of concurrent requests to a given origin at a time.
+
+
+`var AWS = require('aws-sdk');`
+`var https = require('https');`
+`var agent = new https.Agent({`
+   `maxSockets: 25`
+`});`
+
+`AWS.config.update({`
+   `httpOptions:{`
+      `agent: agent`
+   `}`
+`});`
+
+The same can be done per service.
+
+var AWS = require('aws-sdk');
+var https = require('https');
+var agent = new https.Agent({
+   maxSockets: 25
+});
+
+`var dynamodb = new AWS.DynamoDB({`
+   `apiVersion: '2012-08-10'`
+   `httpOptions:{`
+      `agent: agent`
+   `}`
+`});`
 
 # Reference Links
 * AWS SDK for Node.js API Documentation - [https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/index.html](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/index.html)
