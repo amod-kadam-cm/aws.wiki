@@ -83,3 +83,6 @@ else
 
 ## Using a Request Object Event Listener
 Run `s3requestobjevtlistener.js` 
+
+## Using Promise
+Run `s3promise.js`
