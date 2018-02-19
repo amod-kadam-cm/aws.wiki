@@ -23,4 +23,13 @@ In my case it is in 'D:\Program Files\nodejs' folder.
 
 Run` node --version` and it should show output as` v8.9.4 `
 
+# Configure AWS SDK for Node.js
+
+Install 
+
+`npm install aws-sdk`
+
+
+
+
 
