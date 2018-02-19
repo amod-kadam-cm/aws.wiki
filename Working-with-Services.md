@@ -20,9 +20,12 @@ Pass Parameters as JSON
 Pass parameters using 'params' parameter
 `var s3bucket = new AWS.S3({params: {Bucket: 'myBucket'}, apiVersion: '2006-03-01' });`
 
-`myBucket` is used a a default value in case caller does not pass it. 
+`myBucket` is used a a default value in case caller does not pass it.
+ 
 It can be overridden if required
-`var s3bucket = new AWS.S3({ params: {Bucket: 'myBucket'}, apiVersion: '2006-03-01' });
-s3bucket.getObject({Key: 'keyName'});
-// ...
-s3bucket.getObject({Bucket: 'myOtherBucket', Key: 'keyOtherName'});`
+`var s3bucket = new AWS.S3({ params: {Bucket: 'myBucket'}, apiVersion: '2006-03-01' });`
+
+`s3bucket.getObject({Key: 'keyName'});`
+
+
+`s3bucket.getObject({Bucket: 'myOtherBucket', Key: 'keyOtherName'});`
