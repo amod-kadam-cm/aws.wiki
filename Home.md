@@ -25,9 +25,22 @@ Run` node --version` and it should show output as` v8.9.4 `
 
 # Configure AWS SDK for Node.js
 
-Install 
+## Install 
 
 `npm install aws-sdk`
+
+## Configure security credentials
+
+[default]
+
+
+aws_access_key_id = your_access_key
+
+
+aws_secret_access_key = your_secret_key
+
+
+
 
 
 
