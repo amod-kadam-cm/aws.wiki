@@ -31,3 +31,29 @@ It can be overridden if required.
 
 
 `s3bucket.getObject({Bucket: 'myOtherBucket', Key: 'keyOtherName'});`
+
+
+`s3bucket.getObject({Bucket: 'myOtherBucket', Key: 'keyOtherName'});`
+
+# Logging 
+* Built in logger supported.
+
+`AWS.config.logger = console;`
+
+* Third party logger can be integrated
+
+`// Require logplease`
+
+`Const myLogger = require(‘logplease’);`
+
+`// Set external log file option`
+
+`myLogger.setLogFile(‘debug.log’);`
+
+`// Set log level`
+
+`myLogger.setLogLevel(‘DEBUG’);`
+
+`// Assign logger to SDK`
+
+`AWS.Config.logger = myLogger;`
