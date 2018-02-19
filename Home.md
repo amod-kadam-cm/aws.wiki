@@ -74,6 +74,14 @@ Create one more profile by opening the credentials file and adding following ent
 
 For further details visit [https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/loading-node-credentials-shared.html](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/loading-node-credentials-shared.html)
 
+## using environment variables
+
+- for this example remove the credentials from ~/.aws/credentials file or simply rename the file
+ set the environment variables and use it
+
+ `set AWS_ACCESS_KEY_ID=AKIAIGVLAWUHEPQWLATQ`
+ `set AWS_SECRET_ACCESS_KEY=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`
+ run s3sample.js 
 
 # Reference Links
 * AWS SDK for Node.js API Documentation - [https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/index.html](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/index.html)
