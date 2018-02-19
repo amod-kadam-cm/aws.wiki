@@ -31,13 +31,11 @@ Run` node --version` and it should show output as` v8.9.4 `
 
 ## Configure security credentials
 
-[default]
+`[default]`
 
+`aws_access_key_id = your_access_key`
 
-aws_access_key_id = your_access_key
-
-
-aws_secret_access_key = your_secret_key
+`aws_secret_access_key = your_secret_key`
 
 
 
