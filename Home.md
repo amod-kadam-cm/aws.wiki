@@ -48,9 +48,32 @@ Run s3sample.js as
 
 `node s3sample.js` [aws/s3sample.js](aws/s3sample.js)
 
-In another example we will understand how to use **shared credentials file** 
+In another example we will understand how to use **profiles ** 
 
-Run s3sharedcreds.js [aws/s3/s3sample.js](aws/s3/s3sample.js)
+Run s3profiles.js 
+
+Using profiles
+
+You can keep your AWS credentials data in a shared file used by SDKs and the command line interface. The SDK for JavaScript automatically searches the shared credentials file for credentials when loading. Where you keep the shared credentials file depends on your operating system:
+
+Linux, Unix, and macOS users: ~/.aws/credentials
+
+Windows users: C:\Users\USER_NAME\.aws\credentials
+
+If you do not already have a shared credentials file, you can create one in the designated directory. Add the following text to the credentials file, replacing <YOUR_ACCESS_KEY_ID> and <YOUR_SECRET_ACCESS_KEY> values:
+
+`[default]`
+`aws_access_key_id = YOUR_ACCESS_KEY_ID`
+`aws_secret_access_key = YOUR_SECRET_ACCESS_KEY`
+
+Create one more profile by opening the credentials file and adding following entries
+
+`[amod_profile]`
+`aws_access_key_id = <access_key>`
+`aws_secret_access_key =<secret_key>`
+
+For further details visit [https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/loading-node-credentials-shared.html](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/loading-node-credentials-shared.html)
+
 
 # Reference Links
 * AWS SDK for Node.js API Documentation - [https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/index.html](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/index.html)
