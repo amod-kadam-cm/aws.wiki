@@ -57,3 +57,6 @@ It can be overridden if required.
 `// Assign logger to SDK`
 
 `AWS.Config.logger = myLogger;`
+
+# Calling Services Asynchronously 
+All requests made through SDK are asynchronous.
