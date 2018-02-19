@@ -85,6 +85,12 @@ For further details visit [https://docs.aws.amazon.com/sdk-for-javascript/v2/dev
 
  `run s3sample.js `
 
+## Using config.json 
+
+Read the credentials from configuration file.
+
+Run node `s3config.js`
+
 # Reference Links
 * AWS SDK for Node.js API Documentation - [https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/index.html](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/index.html)
 
