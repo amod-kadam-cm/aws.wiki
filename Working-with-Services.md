@@ -17,7 +17,8 @@ Primary reference is [https://docs.aws.amazon.com/sdk-for-javascript/v2/develope
 Pass Parameters as JSON 
 `s3.getObject({Bucket: 'bucketName', Key: 'keyName'});`
 
-Pass parameters using 'params' parameter
+Pass parameters using 'params' parameter.
+
 `var s3bucket = new AWS.S3({params: {Bucket: 'myBucket'}, apiVersion: '2006-03-01' });`
 
 `myBucket` is used a a default value in case caller does not pass it.
