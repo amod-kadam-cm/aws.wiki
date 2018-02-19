@@ -91,6 +91,13 @@ Read the credentials from configuration file.
 
 Run node `s3config.js`
 
+## Using API Versions
+By default AWS client will use latest version. 
+
+So it is better to lock your client to specific version of API in PRODUCTION to avoid any surprises due to changes in the API.
+
+For further details refer [https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/locking-api-versions.html](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/locking-api-versions.html)
+
 # Reference Links
 * AWS SDK for Node.js API Documentation - [https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/index.html](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/index.html)
 
