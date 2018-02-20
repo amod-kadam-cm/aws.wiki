@@ -32,6 +32,8 @@ Perform _Lab 1 - Executing basic 'Hello from Lambda'_ from AWS console
     `console.log("LoggroupName " + context.logGroupName + "LogstreamName" + context.logStreamName );`
 `};`
 
+## Lab - Error Handling 
+[https://github.com/amod-kadam-cm/aws/blob/master/lambda/index.js](https://github.com/amod-kadam-cm/aws/blob/master/lambda/index.js)
 
 # Using AWS SAM (Serverless Application Model)
 
