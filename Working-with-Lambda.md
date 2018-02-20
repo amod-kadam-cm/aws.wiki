@@ -35,6 +35,8 @@ Perform _Lab 1 - Executing basic 'Hello from Lambda'_ from AWS console
 ## Lab - Error Handling 
 [https://github.com/amod-kadam-cm/aws/blob/master/lambda/index.js](https://github.com/amod-kadam-cm/aws/blob/master/lambda/index.js)
 
+[https://github.com/amod-kadam-cm/aws/blob/master/lambda/error.js](https://github.com/amod-kadam-cm/aws/blob/master/lambda/error.js)
+
 # Using AWS SAM (Serverless Application Model)
 
 ## Install Docker 
