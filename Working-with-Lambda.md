@@ -8,7 +8,12 @@
 * Programming Model 
 
 
+# Programming Model
+Role should be created with AWS Lambda full access
 
+## Lab - Executing basic lambda function
+
+Perform _Lab 1 - Executing basic 'Hello from Lambda'_ from AWS console
 
 # Using AWS SAM (Serverless Application Model)
 
@@ -20,6 +25,3 @@ I don't have Windows 10 and will skip this.
 
 # Using Lambda function from console
 
-Role should be created with AWS Lambda full access
-
-Lab 1 - Executing basic 'Hello from Lambda'
