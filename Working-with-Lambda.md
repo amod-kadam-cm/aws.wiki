@@ -2,7 +2,11 @@
 * What is serverless model ?
 * Consequences of serverless model
 * Lambda in the context of serverless
-* Writing simple lambda function using AWS Console 
+* Writing simple lambda function using AWS Console and testing it
+* Concept of Environment, CPU and Memory 
+* Development Life-cycle - author , deploy, test , monitor and troubleshoot
+* Programming Model 
+
 
 
 
