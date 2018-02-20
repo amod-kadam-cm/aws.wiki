@@ -48,6 +48,8 @@ If tested OK then we will create a deployment package. It is a simple zip file w
 
 lambdadeployment.zip
 
+4) Specify the .zip file name as your deployment package at the time you create your Lambda function.
+
 
 # Using AWS SAM (Serverless Application Model)
 
