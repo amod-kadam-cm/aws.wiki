@@ -13,6 +13,8 @@
 * Event & Context objects
 * Logging 
 * Exception handling
+## Programming Model with Node.js
+[https://docs.aws.amazon.com/lambda/latest/dg/nodejs-prog-model-handler.html](https://docs.aws.amazon.com/lambda/latest/dg/nodejs-prog-model-handler.html)
 
 Role should be created with AWS Lambda full access
 
