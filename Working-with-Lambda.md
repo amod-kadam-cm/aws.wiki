@@ -23,7 +23,6 @@ Role should be created with AWS Lambda full access
 Perform _Lab 1 - Executing basic 'Hello from Lambda'_ from AWS console
 
 `exports.handler = (event, context, callback) => {`
-
     `console.log("hi");`
 
     `console.error("Erro");`
@@ -31,7 +30,6 @@ Perform _Lab 1 - Executing basic 'Hello from Lambda'_ from AWS console
     `callback(null, 'Hello from Lambda');`
 
     `console.log("LoggroupName " + context.logGroupName + "LogstreamName" + context.logStreamName );`
-
 `};`
 
 
