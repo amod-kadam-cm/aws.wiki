@@ -50,6 +50,9 @@ lambdadeployment.zip
 
 4) Specify the .zip file name as your deployment package at the time you create your Lambda function.
 
+Execute following command from console to upload the package file 
+
+`aws lambda create-function --region us-east-1 --function-name lambdadeploymendemo --zip-file fileb://lambdadeployment.zip --role arn:aws:iam::123456789012:role/amod_lambda_full_access --handler readfile.handler --runtime nodejs6.10 --profile default --timeout 10 --memory-size 1024`
 
 # Using AWS SAM (Serverless Application Model)
 
