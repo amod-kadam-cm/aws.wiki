@@ -9,6 +9,11 @@
 
 
 # Programming Model
+* Handler 
+* Event & Context objects
+* Logging 
+* Exception handling
+
 Role should be created with AWS Lambda full access
 
 ## Lab - Executing basic lambda function
