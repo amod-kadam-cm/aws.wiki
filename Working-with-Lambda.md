@@ -23,18 +23,23 @@ Role should be created with AWS Lambda full access
 Perform _Lab 1 - Executing basic 'Hello from Lambda'_ from AWS console
 
 `exports.handler = (event, context, callback) => {`
-    `// TODO implement`
+
     `console.log("hi");`
+
     `console.error("Erro");`
+
     `callback(null, 'Hello from Lambda');`
+
     `console.log("LoggroupName " + context.logGroupName + "LogstreamName" + context.logStreamName );`
+
 `};`
+
 
 # Using AWS SAM (Serverless Application Model)
 
 ## Install Docker 
 
-On Windows 10 [ https://store.docker.com/editions/community/docker-ce-desktop-windows]( https://store.docker.com/editions/community/docker-ce-desktop-windows)
+ On Windows 10 [ https://store.docker.com/editions/community/docker-ce-desktop-windows]( https://store.docker.com/editions/community/docker-ce-desktop-windows)
 
 I don't have Windows 10 and will skip this.
 
