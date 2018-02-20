@@ -1,3 +1,11 @@
+# Topics
+* What is serverless model ?
+* Consequences of serverless model
+* Lambda in the context of serverless
+* Writing simple lambda function using AWS Console 
+
+
+
 # Using AWS SAM (Serverless Application Model)
 
 ## Install Docker 
@@ -8,4 +16,6 @@ I don't have Windows 10 and will skip this.
 
 # Using Lambda function from console
 
-1) Role should be created with AWS Lambda full access
+Role should be created with AWS Lambda full access
+
+Lab 1 - Executing basic 'Hello from Lambda'
