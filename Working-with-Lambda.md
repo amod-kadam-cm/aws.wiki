@@ -37,6 +37,18 @@ Perform _Lab 1 - Executing basic 'Hello from Lambda'_ from AWS console
 
 [https://github.com/amod-kadam-cm/aws/blob/master/lambda/error.js](https://github.com/amod-kadam-cm/aws/blob/master/lambda/error.js)
 
+## Lab - Creating Deployment Package
+
+1) When creating the zip, include only the code and its dependencies, not the containing folder.
+2) Create lambdareadme.txt with some content. e.g.  (lambda - can you read me ?
+3) Create readfile.js which should read the content of this file.
+
+Ensure that the code is working in local environment.
+If tested OK then we will create a deployment package. It is a simple zip file which includes only the code and its dependencies and not the containing folder.
+
+lambdadeployment.zip
+
+
 # Using AWS SAM (Serverless Application Model)
 
 ## Install Docker 
