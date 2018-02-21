@@ -87,6 +87,8 @@ Deploy the lambda function by executing following command.
 
 You should see similar output as shown below.
 
+![Output of deploy](https://github.com/amod-kadam-cm/aws/blob/master/images/creating_sam_function.png)
+
 Tip : For YML editor use It is better to configure Notepad++ for showing whitespace and TAB (View|Show Symbol|Show Whitespace and TAB
 # Using AWS SAM (Serverless Application Model)
 
