@@ -60,6 +60,7 @@ Execute following command from console to upload the package file
 * Aliases - mutable , can point to different version , 
 * Versions - immutable
 * As a best practice Use Aliases in event source mapping 
+* Rollback and Upgrade is easier
 
 # Using AWS SAM (Serverless Application Model)
 
