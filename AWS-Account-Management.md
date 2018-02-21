@@ -30,3 +30,6 @@
 * Controls what is allowed 
 * Concept of Whitelisting and Blacklisting
 * Master Account is not affected by SCP
+
+# Questions
+Do we need credit card for creating account through Organizations ?
