@@ -4,4 +4,4 @@
 - Single Payer Account
 * Member Account 
 - Added to Master Account for billing purpose
-* Benefits of total pricing is provided at account level
+* Benefits of total pricing - Volume Discount is provided at Master Account 
