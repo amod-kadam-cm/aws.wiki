@@ -96,6 +96,9 @@ You should see similar output as shown below.
 
 Follow the instructions provided at [AWS CLI Deployment using SAM](https://docs.aws.amazon.com/lambda/latest/dg/serverless-deploy-wt.html)
 
+**SAM ** - for lambda - function, event source , permission (using role or managed policies ) + other resources
+**Deployment Package** - code and dependencies
+
 Tip : For YML editor use It is better to configure Notepad++ for showing whitespace and TAB (View|Show Symbol|Show Whitespace and TAB
 # Using AWS SAM (Serverless Application Model)
 
