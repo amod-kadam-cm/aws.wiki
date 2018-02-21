@@ -6,6 +6,8 @@
 - Added to Master Account for billing purpose
 * Benefits of total pricing - Volume Discount is provided at Master Account 
 
+![AWS Organization](https://docs.aws.amazon.com/organizations/latest/userguide/images/BasicOrganization.png)
+
 # Organization
 * Account can have only single Organization
 * Account Management Capabilites
