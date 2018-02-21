@@ -31,6 +31,8 @@
 * Concept of Whitelisting and Blacklisting
 * Master Account is not affected by SCP
 * SCP are **filters** and not actual permissions. Those permissions must be set explicitly in respective account.
+
+![https://github.com/amod-kadam-cm/aws/blob/master/images/SCP_All_FeatureSet_Enabled.png](https://github.com/amod-kadam-cm/aws/blob/master/images/SCP_All_FeatureSet_Enabled.png)
 * For applying SCP MASTER account need to 'finalize the process'
 ![https://github.com/amod-kadam-cm/aws/blob/master/images/enable_disable_scp.png](https://github.com/amod-kadam-cm/aws/blob/master/images/enable_disable_scp.png)
 
