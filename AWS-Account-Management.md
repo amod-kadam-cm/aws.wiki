@@ -25,4 +25,7 @@
 * Member account can be only part of single OU at a time
 * Supported Operations - Rename, Delete
 
-
+# Service Control Policies (SCP)
+* Can be applied at OU or Account level
+* Controls what is allowed 
+* Concept of White listing and Blacklisting
