@@ -94,6 +94,8 @@ You should see similar output as shown below.
 * Packaging (creating zip + uploading it to s3 bucket)
 * Deploying to AWS Account
 
+Follow the instructions provided at [AWS CLI Deployment using SAM](https://docs.aws.amazon.com/lambda/latest/dg/serverless-deploy-wt.html)
+
 Tip : For YML editor use It is better to configure Notepad++ for showing whitespace and TAB (View|Show Symbol|Show Whitespace and TAB
 # Using AWS SAM (Serverless Application Model)
 
