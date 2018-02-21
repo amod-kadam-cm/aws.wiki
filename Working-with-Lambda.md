@@ -54,9 +54,23 @@ Execute following command from console to upload the package file
 
 `aws lambda create-function --region us-east-1 --function-name lambdadeploymendemo --zip-file fileb://lambdadeployment.zip --role arn:aws:iam::123456789012:role/amod_lambda_full_access --handler readfile.handler --runtime nodejs6.10 --profile default --timeout 10 --memory-size 1024`
 
+# Versioning and Aliases
+![https://docs.aws.amazon.com/lambda/latest/dg/images/alias_intro_2_10.png](https://docs.aws.amazon.com/lambda/latest/dg/images/alias_intro_2_10.png)
+* Think like 2 tier architecture
+* Aliases - mutable , can point to different version , 
+* Versions - immutable
+* As a best practice Use Aliases in event source mapping 
+
 # Using AWS SAM (Serverless Application Model)
 
+1) Connect to ec2 server
+2) Ensure Docker is insalled
+3) Ensure npm is installed
+4) Install sam-local 
+`npm install -g aws-sam-local`
+
 ## Install Docker 
+
 
  On Windows 10 [ https://store.docker.com/editions/community/docker-ce-desktop-windows]( https://store.docker.com/editions/community/docker-ce-desktop-windows)
 
