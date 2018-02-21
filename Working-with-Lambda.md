@@ -89,6 +89,11 @@ You should see similar output as shown below.
 
 ![Output of deploy](https://github.com/amod-kadam-cm/aws/blob/master/images/creating_sam_function.png)
 
+### Lab - Creating Function using SAM , Environment Varialbles
+* How to use environment variables
+* Packaging (creating zip + uploading it to s3 bucket)
+* Deploying to AWS Account
+
 Tip : For YML editor use It is better to configure Notepad++ for showing whitespace and TAB (View|Show Symbol|Show Whitespace and TAB
 # Using AWS SAM (Serverless Application Model)
 
