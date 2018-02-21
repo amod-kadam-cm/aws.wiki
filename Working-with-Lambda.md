@@ -64,6 +64,7 @@ Execute following command from console to upload the package file
 ## Routing the ALIAS to two versions with Weighted Routing
 Useful for testing the new versions. Similar to Route53 weighted routing.
 
+![Routing in Lambda](https://github.com/amod-kadam-cm/aws/blob/master/images/lambda_routing_traffic_to_two_versions.png)
 Demo using "amodnewtest:PROD"
 
 
