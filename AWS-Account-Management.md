@@ -31,6 +31,7 @@
 * Concept of Whitelisting and Blacklisting
 * Master Account is not affected by SCP
 * SCP are **filters** and not actual permissions. Those permissions must be set explicitly in respective account.
+* For applying SCP MASTER account need to 'finalize the process'
 
 # Questions
 Do we need credit card for creating account through Organizations ?
