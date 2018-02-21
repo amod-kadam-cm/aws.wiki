@@ -64,6 +64,7 @@ Execute following command from console to upload the package file
 ## Routing the ALIAS to two versions with Weighted Routing
 Useful for testing the new versions. Similar to Route53 weighted routing.
 
+Demo using "amodnewtest:PROD"
 
 
 
