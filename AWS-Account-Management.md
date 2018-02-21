@@ -6,8 +6,21 @@
 - Added to Master Account for billing purpose
 * Benefits of total pricing - Volume Discount is provided at Master Account 
 
+# Organization
+* Account can have only single Organization
+* Account Management Capabilites
+* Consolidated Billing Management
+* Hierarchical Grouping for better structure 
+* Nesting of OUs 
+* Control over API access at member account level. Even member account Admin cannot override the policy
+* Integrated with IAM - both should allow i.e. at organization level and at IAM level.
+* No charges
+
+
 # Organization Unit (OU)
 * Policy can be applied to OU
 * 1 organization can have many OUs
 * Member account can be only part of single OU at a time
 * Supported Operations - Rename, Delete
+
+
