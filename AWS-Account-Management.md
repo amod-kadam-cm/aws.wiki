@@ -28,7 +28,7 @@
 # Service Control Policies (SCP)
 * Can be applied at OU or Account level
 * Controls what is allowed 
-* Concept of Whitelisting and Blacklisting
+* Concept of **Whitelisting **and **Blacklisting**
 * Master Account is not affected by SCP
 * SCP are **filters** and not actual permissions. Those permissions must be set explicitly in respective account.
 
