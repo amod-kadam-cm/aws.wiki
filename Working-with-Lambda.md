@@ -69,8 +69,9 @@ Useful for testing the new versions. Similar to Route53 weighted routing.
 ![Routing in Lambda](https://github.com/amod-kadam-cm/aws/blob/master/images/lambda_routing_traffic_to_two_versions.png)
 Demo using "amodnewtest:PROD"
 
-## Using Serverless Application Model
+## Using Serverless Application Model (SAM)
 
+[AWS SAM Specification](https://github.com/awslabs/serverless-application-model/blob/master/versions/2016-10-31.md)
 
 # Using AWS SAM (Serverless Application Model)
 
