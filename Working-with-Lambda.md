@@ -73,6 +73,18 @@ Demo using "amodnewtest:PROD"
 
 [AWS SAM Specification](https://github.com/awslabs/serverless-application-model/blob/master/versions/2016-10-31.md)
 
+### Lab - Creating simple function using SAM 
+1) Create a function `hellosamfunction.js`
+2) Create a zip file `hellosamfunction.zip`
+3) Create a bucket or use existing bucket and folder `amod.kadam/lambda/`
+4) Upload the zip file to folder
+5) Create or use existing role which should have all required permissions (amod_lambda_full_access)
+6) Create SAMCreatedFunction.yml file and specify all the correct values.
+
+Deploy the lambda function by executing following command.
+
+`aws cloudformation deploy --template-file SAMCreatedFunction.yml --stack-name amod-sam-lambda --capabilities CAPABILITY_IAM`
+
 Tip : For YML editor use It is better to configure Notepad++ for showing whitespace and TAB (View|Show Symbol|Show Whitespace and TAB
 # Using AWS SAM (Serverless Application Model)
 
