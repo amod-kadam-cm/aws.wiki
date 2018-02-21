@@ -32,6 +32,7 @@
 * Master Account is not affected by SCP
 * SCP are **filters** and not actual permissions. Those permissions must be set explicitly in respective account.
 * For applying SCP MASTER account need to 'finalize the process'
+![https://github.com/amod-kadam-cm/aws/blob/master/images/enable_disable_scp.png](https://github.com/amod-kadam-cm/aws/blob/master/images/enable_disable_scp.png)
 
 # Questions
 Do we need credit card for creating account through Organizations ?
