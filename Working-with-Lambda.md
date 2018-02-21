@@ -85,6 +85,8 @@ Deploy the lambda function by executing following command.
 
 `aws cloudformation deploy --template-file SAMCreatedFunction.yml --stack-name amod-sam-lambda --capabilities CAPABILITY_IAM`
 
+You should see similar output as shown below.
+
 Tip : For YML editor use It is better to configure Notepad++ for showing whitespace and TAB (View|Show Symbol|Show Whitespace and TAB
 # Using AWS SAM (Serverless Application Model)
 
