@@ -61,6 +61,11 @@ Execute following command from console to upload the package file
 * Versions - immutable
 * As a best practice Use Aliases in event source mapping 
 * Rollback and Upgrade is easier
+## Routing the ALIAS to two versions with Weighted Routing
+Useful for testing the new versions. Similar to Route53 weighted routing.
+
+
+
 
 # Using AWS SAM (Serverless Application Model)
 
