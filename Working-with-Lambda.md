@@ -102,6 +102,11 @@ Follow the instructions provided at [AWS CLI Deployment using SAM](https://docs.
 Tip : For YML editor use It is better to configure Notepad++ for showing whitespace and TAB (View|Show Symbol|Show Whitespace and TAB
 # Lab - Integrating S3 and Lambda
 
+1) `amod.kadam.lambda` bucket is creaeted
+2) `amod.kadam.lambda.resized` is also created 
+
+[S3 and Lambda](https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example.html)
+
 # Using AWS SAM (Serverless Application Model)
 
 1) Connect to ec2 server
