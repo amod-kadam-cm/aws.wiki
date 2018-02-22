@@ -104,6 +104,14 @@ Tip : For YML editor use It is better to configure Notepad++ for showing whitesp
 
 1) `amod.kadam.lambda` bucket is creaeted
 2) `amod.kadam.lambda.resized` is also created 
+3) Create Lambda function code.
+4) Create deployment package
+5) Create Role or use existing role.
+6) Crete Lambda function in AWS
+
+`aws lambda create-function --region us-east-1 --function-name CreateThumbnail --zip-file fileb://CreateThumbnail.zip --role arn:aws:iam::123456789012:role/amod_lambda_full_access --handler CreateThumbnail.handler --runtime nodejs6.10 --profile default --timeout 10 --memory-size 1024`
+
+
 
 [S3 and Lambda Integration ](https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example.html)
 
