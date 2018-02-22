@@ -119,7 +119,8 @@ Did not work for me. However good enough to understand the concept.
 8) Also configure permission for lambda to allow S3 to invoke function.
 
 `aws lambda add-permission  --region us-east-1  --function-name CreateThumbnail  --statement-id 1  --principal s3.amazonaws.com  --action lambda:InvokeFunction  --source-arn arn:aws:s3:::amod.kadam --source-account 012345678358912 --profile default`
-
+9) Configure S3 bucket permissions so as to fire event (Put) and Invoke Lambda function.
+10) Upload the file to S3 bucket and see the CloudWatch logs and check various CloudWatch Monitoring metrics.
 
 [S3 and Lambda Integration ](https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example.html)
 
