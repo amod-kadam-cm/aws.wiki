@@ -124,7 +124,11 @@ Did not work for me. However good enough to understand the concept.
 
 [S3 and Lambda Integration ](https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example.html)
 
-# Using AWS SAM (Serverless Application Model)
+# Best Practices
+
+[Lambda Best Practices](https://docs.aws.amazon.com/lambda/latest/dg/best-practices.html)
+
+# Using AWS SAM Locally (Serverless Application Model)
 
 1) Connect to ec2 server
 2) Ensure Docker is insalled
