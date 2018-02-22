@@ -125,6 +125,29 @@ Did not work for me. However good enough to understand the concept.
 [S3 and Lambda Integration ](https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example.html)
 
 # Best Practices
+## Function Code
+**Separate the Lambda handler (entry point) from your core logic.**
+
+`exports.myHandler = function(event, context, callback) {`
+	`var foo = event.foo;`
+	`var bar = event.bar;`
+	`var result = MyLambdaFunction (foo, bar);`
+ 
+	`callback(null, result);`
+`}`
+ 
+`function MyLambdaFunction (foo, bar) {`
+	`// MyLambdaFunction logic here`
+`}`
+
+**Use Environment Variables **
+e.g Don't hard code values of bucket name
+
+**Control dependencies in your package **
+Put all dependencies with your deployment package.
+
+**Minimize the runtime dependencies**
+Similar to import.* vs import java.util.Date 
 
 [Lambda Best Practices](https://docs.aws.amazon.com/lambda/latest/dg/best-practices.html)
 
