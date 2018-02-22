@@ -105,7 +105,7 @@ Tip : For YML editor use It is better to configure Notepad++ for showing whitesp
 1) `amod.kadam.lambda` bucket is creaeted
 2) `amod.kadam.lambda.resized` is also created 
 
-[S3 and Lambda](https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example.html)
+[S3 and Lambda Integration ](https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example.html)
 
 # Using AWS SAM (Serverless Application Model)
 
