@@ -149,6 +149,16 @@ Put all dependencies with your deployment package.
 **Minimize the runtime dependencies**
 Similar to import.* vs import java.util.Date 
 
+**Simplify the framework**
+Use simpler IoC framework (Dagger ) instead of Spring
+
+**Avoid using recursive code**
+
+## Using DLQS
+
+* By default, a failed Lambda function invoked asynchronously is retried twice, and then the event is discarded. 
+* Using Dead Letter Queues (DLQ), you can indicate to Lambda that unprocessed events should be sent to an Amazon SQS queue or Amazon SNS topic instead, where you can take further action.
+
 [Lambda Best Practices](https://docs.aws.amazon.com/lambda/latest/dg/best-practices.html)
 
 # Using AWS SAM Locally (Serverless Application Model)
