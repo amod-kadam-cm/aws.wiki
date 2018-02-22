@@ -116,6 +116,10 @@ Tip : For YML editor use It is better to configure Notepad++ for showing whitesp
 `aws lambda invoke --invocation-type Event  --function-name CreateThumbnail  --region us-east-1  --payload file://inputfile.txt --profile default  outputfile.txt`
 
 Did not work for me. However good enough to understand the concept.
+8) Also configure permission for lambda to allow S3 to invoke function.
+
+`aws lambda add-permission  --region us-east-1  --function-name CreateThumbnail  --statement-id 1  --principal s3.amazonaws.com  --action lambda:InvokeFunction  --source-arn arn:aws:s3:::amod.kadam --source-account 012345678358912 --profile default`
+
 
 [S3 and Lambda Integration ](https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example.html)
 
