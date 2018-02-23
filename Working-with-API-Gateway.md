@@ -59,7 +59,13 @@ In this lab
 
 [Using Stage Variables to manage Lambda](https://aws.amazon.com/blogs/compute/using-api-gateway-stage-variables-to-manage-lambda-functions/)
 
- 
+# Controlling Access
+* Using IAM - assumrole and policies
+* Enable CORS 
+* Custom Authorizors
+* Cognito Pool
+* Client Certificates
+* Usage Plans
 [Integrating with AWS Lambda ](https://docs.aws.amazon.com/apigateway/latest/developerguide/integrating-api-with-aws-services-lambda.html)
 
 
