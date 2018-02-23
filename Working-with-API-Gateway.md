@@ -3,6 +3,9 @@
 ## API Gateway Architecture
 ![API Gateway ](https://docs.aws.amazon.com/apigateway/latest/developerguide/images/BackplaneArch.png)
 
+**Benefits**
+* No need to develop your own auth mechanism
+
 ## Types of Integration
 * Lambda Integration 
 * HTTP Integration
