@@ -40,9 +40,17 @@
 * Use Regional Endpoint if requests are originating from same region where APIs are deployed  (e.g EC2 in same region) 
 * Shown as 'Resource / Method' combination - indicates Authorization and API Keys 
 
-### Lab -
+### Lab -One more Lambda Integration
 
-[https://docs.aws.amazon.com/apigateway/latest/developerguide/integrating-api-with-aws-services-lambda.html](https://docs.aws.amazon.com/apigateway/latest/developerguide/integrating-api-with-aws-services-lambda.html)
+* For asynchronous invocation add `X-Amz-Invocation-Type:Event` header to integration request
+* For synchronous invocation - add `X-Amz-Invocation-Type:Request`
+
+In this lab 
+* setup `calc` lambda function with + , - , * and /
+* Invoke that using API Gateway
+
+ 
+[Integrating with AWS Lambda ](https://docs.aws.amazon.com/apigateway/latest/developerguide/integrating-api-with-aws-services-lambda.html)
 
 
 [https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-create-api-from-example.html](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-create-api-from-example.html)
