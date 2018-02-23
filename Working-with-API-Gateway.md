@@ -17,11 +17,18 @@
 * Private Integration
 * Integration with AWS services
 
+### Lab - Integrating AWS Lambda function with API Gateway
+1) Create a lambda function.
+2) API Gateway passes the input to the Lambda function from the client as the integration request body. 
+
 ### Lab - Getting started with HTTP Integration
+
+[Getting Started with Lambda Custom Integration](https://docs.aws.amazon.com/apigateway/latest/developerguide/getting-started-lambda-non-proxy-integration.html)
 
 * How to integrated already existing endpoint ?
 * Use Regional Endpoint if requests are originating from same region where APIs are deployed  (e.g EC2 in same region) 
 * Shown as 'Resource / Method' combination - indicates Authorization and API Keys 
+
 
 
 [https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-create-api-from-example.html](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-create-api-from-example.html)
