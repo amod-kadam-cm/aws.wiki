@@ -10,6 +10,7 @@
 
 **Benefits**
 * No need to develop your own auth mechanism
+* Validations such as request parameter, body parameters are supported
 
 ## Types of Integration
 * Lambda Integration 
