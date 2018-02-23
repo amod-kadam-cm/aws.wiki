@@ -46,6 +46,10 @@
 * For asynchronous invocation add `X-Amz-Invocation-Type:Event` header to integration request
 * For synchronous invocation - add `X-Amz-Invocation-Type:Request`
 
+Typical steps with API Gateway are 
+* Create Resource in API gateway
+* Create ACTION on that resource 
+* Configure Method Request  , Integration Request, Mapping Template, Integration Response and Method Response
 In this lab 
 * setup `calc` lambda function with + , - , * and /
 * Invoke that using API Gateway
