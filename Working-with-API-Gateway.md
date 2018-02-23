@@ -55,6 +55,10 @@ In this lab
 * setup `calc` lambda function with + , - , * and /
 * Invoke that using API Gateway
 
+### Lab - Using Stage Variables
+
+[Using Stage Variables to manage Lambda](https://aws.amazon.com/blogs/compute/using-api-gateway-stage-variables-to-manage-lambda-functions/)
+
  
 [Integrating with AWS Lambda ](https://docs.aws.amazon.com/apigateway/latest/developerguide/integrating-api-with-aws-services-lambda.html)
 
