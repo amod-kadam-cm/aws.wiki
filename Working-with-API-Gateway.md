@@ -22,6 +22,11 @@
 2) API Gateway passes the input to the Lambda function from the client as the integration request body. 
 
 ### Lab - Getting started with HTTP Integration
+* Understand Using Any Method 
+* Mapping Template needs to be defined.
+* API Gateway passes input as a Request Body 
+* Returns output of any JSON object - can have String, Number, Boolean , Binary(blob)
+* Legacy method and recommended to use Proxy Integration
 
 [Getting Started with Lambda Custom Integration](https://docs.aws.amazon.com/apigateway/latest/developerguide/getting-started-lambda-non-proxy-integration.html)
 
