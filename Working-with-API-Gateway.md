@@ -47,6 +47,7 @@
 * For synchronous invocation - add `X-Amz-Invocation-Type:Request`
 
 Typical steps with API Gateway are 
+* Create API 
 * Create Resource in API gateway
 * Create ACTION on that resource 
 * Configure Method Request  , Integration Request, Mapping Template, Integration Response and Method Response
