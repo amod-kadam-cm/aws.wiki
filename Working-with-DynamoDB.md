@@ -34,4 +34,4 @@
 ## Pre-reqisites
 
 * Setup Access Keys and Secret keys
-* Builds on earlier Lab and expect **Movies **tables to created 
+* Builds on earlier Lab and expect **Movies** table to be available in DynamoDB
