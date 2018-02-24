@@ -17,3 +17,7 @@ describe stream
 
 `aws kinesis describe-stream --stream-name amod-kinesis-stream`
 
+put record into stream
+
+`__aws kinesis put-record --stream-name amod-kinesis-stream --partition-key 123 --data testdata__`
+
