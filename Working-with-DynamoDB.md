@@ -18,8 +18,13 @@
 ## Lab - Create your first DynamoDB Table and Query it
 * How to create table , Insert record, Query data
 [Getting Started Tutorial with DynamoDB](https://aws.amazon.com/getting-started/tutorials/create-nosql-table/)
-### Partition Key
+
+**Partition Key**
 
 * Used to spread data across partitions for scalability
 * Choose an attribute with a **wide range of values** and that is likely to have evenly distributed access patterns
+
+**Auto Scaling**
+* Enable autoscaling. It will create a default role as AWSServiceRoleForApplicationAutoScaling_DynamoDBTable
+
 
