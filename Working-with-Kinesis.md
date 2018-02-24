@@ -28,3 +28,15 @@ put record into stream
 
 `__aws kinesis get-records --shard-iterator AAAAAAAAAAGIVVhAXAzNVICI9aqqXtNrPCfQj9ceFIpy0B5eIGLR/N+qUal+sCsrxf+/cEUS1ALRHn9PwARN8Yn7hW3zuPLf0pfBP9G/jamw0Z++hMQGUckmHWCldpN5eqOVU+wHbUAREpzZW8nfBovjsR6jqrq1j00vaiGt17TuR60J0k4AJYYIf+2rbJf2W1n3PN0vl02wK5NqP4IXavwopTk4dpALEmdXutfO0Kv7DAC0At9CfQ==__`
 
+## Duplicate Records
+* May arise due to Producer Retries or Consumer Retries
+### Producer Retries
+* PutRecord did not get an ACK so producer tries to Put the record again resulting in duplicate
+* Introduce 'Primary Key' attribute in PAYLOAD and handle duplication in Consumer
+
+### Consumer Retries
+* Consumer Restart
+
+## Encryption
+* Using KMS - use AWS provided master key or user defined key
+* Data at REST is encrypted
