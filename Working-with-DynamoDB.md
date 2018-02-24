@@ -14,3 +14,8 @@
 * Local Secondary Index
 * Best Practices
 * Limits and Pricing
+
+## Lab - Create your first DynamoDB Table and Query it
+* How to create table , Insert record, Query data
+[Getting Started Tutorial with DynamoDB](https://aws.amazon.com/getting-started/tutorials/create-nosql-table/)
+
