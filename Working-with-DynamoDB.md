@@ -1,1 +1,16 @@
-DynamoDB Reference Material
+# Topics
+Developing Flexible NoSQL Solutions with Amazon DynamoDB
+Using DynamoDB locally
+Using DynamoDB from AWS
+Difference between using DynamoDB locally vs using directly in AWS
+Using DynamoDB with Command Line Interface
+Overview and Key Concepts
+Tables , Primary Key , Hash and Sort Keys , Items
+Performing CRUD operations
+Partitioning and Throughput
+Understanding RCU and WCU
+Indexing
+Global Secondary Index
+Local Secondary Index
+Best Practices
+Limits and Pricing
