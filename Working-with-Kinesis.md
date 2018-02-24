@@ -28,6 +28,8 @@ put record into stream
 
 `__aws kinesis get-records --shard-iterator AAAAAAAAAAGIVVhAXAzNVICI9aqqXtNrPCfQj9ceFIpy0B5eIGLR/N+qUal+sCsrxf+/cEUS1ALRHn9PwARN8Yn7hW3zuPLf0pfBP9G/jamw0Z++hMQGUckmHWCldpN5eqOVU+wHbUAREpzZW8nfBovjsR6jqrq1j00vaiGt17TuR60J0k4AJYYIf+2rbJf2W1n3PN0vl02wK5NqP4IXavwopTk4dpALEmdXutfO0Kv7DAC0At9CfQ==__`
 
+As the data is base64 encoded use the URL to decode it [https://www.base64decode.org/](https://www.base64decode.org/)
+
 ## Duplicate Records
 * May arise due to Producer Retries or Consumer Retries
 ### Producer Retries
