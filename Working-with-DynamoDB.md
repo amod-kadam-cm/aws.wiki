@@ -44,3 +44,15 @@ Based on
 
 * Setup Access Keys and Secret keys
 * Setup Node.js and AWS SDK 
+
+# Capacity Units (CU)
+* User Provides the values so that DynamoDB service can provision necessary resources 
+## Read Capacity Units (RCU)
+* one strongly consistent rea/second or two eventual consistent read/second for an item up to 4 KB in size
+* 
+## Write Capacity Units(WCU)
+* represents one write per second for an item up to 1 KB in size
+
+## Write Capacity Units (RCU)
+
+
