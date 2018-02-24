@@ -31,3 +31,7 @@
 * Enable autoscaling. It will create a default role as AWSServiceRoleForApplicationAutoScaling_DynamoDBTable
 
 # Lab - Using Node.js with DynamoDB
+## Pre-reqisites
+
+* Setup Access Keys and Secret keys
+* Builds on earlier Lab and expect **Movies **tables to created 
