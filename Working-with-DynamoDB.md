@@ -39,7 +39,9 @@ Based on
 * Perform create, read, update, and delete operations on the table.
 
 * Run simple queries
+Download the sample movies database file from 
 
+[Movies data](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/samples/moviedata.zip)
 ## Pre-reqisites
 
 * Setup Access Keys and Secret keys
