@@ -55,6 +55,5 @@ Download the sample movies database file from
 ## Write Capacity Units(WCU)
 * represents one write per second for an item up to 1 KB in size
 
-## Write Capacity Units (RCU)
 
 
