@@ -55,5 +55,15 @@ Download the sample movies database file from
 ## Write Capacity Units(WCU)
 * represents one write per second for an item up to 1 KB in size
 
+# Best Practices
+## Table Best Practices
+
+Tables are distributed across multiple partitions.
+Aim should be to 
+- spread read and write activity evenly across items 
+- avoid hotspots 
+
+Create table where partition key has a large number of distinct values and values are randomly distributed
+### Choosing Partition Key
 
 
