@@ -58,12 +58,21 @@ Download the sample movies database file from
 # Best Practices
 ## Table Best Practices
 
-Tables are distributed across multiple partitions.
-Aim should be to 
+[https://github.com/awsdocs/amazon-dynamodb-developer-guide/blob/master/doc_source/GuidelinesForTables.md](https://github.com/awsdocs/amazon-dynamodb-developer-guide/blob/master/doc_source/GuidelinesForTables.md)
+
+* Tables are distributed across multiple partitions.
+* Aim should be to 
 - spread read and write activity evenly across items 
 - avoid hotspots 
 
-Create table where partition key has a large number of distinct values and values are randomly distributed
+* Create table where partition key has a large number of distinct values and values are randomly distributed
 ### Choosing Partition Key
+
+User ID, where the application has many users  - Good 
+
+* Randomize Partition Key
+
+Lab ## DynamoDB Streams and Lambda Integration
+
 
 
