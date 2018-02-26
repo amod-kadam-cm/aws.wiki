@@ -72,7 +72,9 @@ User ID, where the application has many users  - Good
 
 * Randomize Partition Key
 
-Lab ## DynamoDB Streams and Lambda Integration
+## Lab -  DynamoDB Streams and Lambda Integration
+
+[https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Streams.Lambda.Tutorial.html](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Streams.Lambda.Tutorial.html)
 
 
 
