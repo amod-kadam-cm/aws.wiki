@@ -19,5 +19,6 @@ Now Run the new task using **docker-get-started** task definition. You will see 
 
 ![https://github.com/amod-kadam-cm/aws/blob/master/images/ecs-new-instance-added-with-new-task.png](https://github.com/amod-kadam-cm/aws/blob/master/images/ecs-new-instance-added-with-new-task.png)
 
+Thus we have seen - how to scale ECS instances, how to run new tasks, how to stop the tasks, 
 
 
