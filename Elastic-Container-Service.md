@@ -15,4 +15,9 @@ This should launch one more ec2 instance and should be reflected in the cluster.
 
 However note that this does not have any TASK running on it. So if you want to scale the TASKS from 1 to 2 you should scale tasks and this run the new container as a 'task' on 2nd node.
 
+Now Run the new task using **docker-get-started** task definition. You will see that new task is created on 2nd node.
+
+![https://github.com/amod-kadam-cm/aws/blob/master/images/ecs-new-instance-added-with-new-task.png](https://github.com/amod-kadam-cm/aws/blob/master/images/ecs-new-instance-added-with-new-task.png)
+
+
 
