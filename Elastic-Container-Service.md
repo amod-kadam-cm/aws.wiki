@@ -11,5 +11,8 @@ Now if you want to SCALE ECS cluster one scale it by using Scale ECS Instance di
 
 This should launch one more ec2 instance and should be reflected in the cluster.
 
+![https://github.com/amod-kadam-cm/aws/blob/master/images/ecs-new-instance-added.png](https://github.com/amod-kadam-cm/aws/blob/master/images/ecs-new-instance-added.png)
+
+However note that this does not have any TASK running on it. So if you want to scale the TASKS from 1 to 2 you should scale tasks and this run the new container as a 'task' on 2nd node.
 
 
