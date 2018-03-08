@@ -124,6 +124,22 @@ Did not work for me. However good enough to understand the concept.
 
 [S3 and Lambda Integration ](https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example.html)
 
+# Lab - Using Versions, Aliases and Traffic Policies
+
+Run the `versionaliasdemo` which has 2 VERSIONS 3 (v1) and 4 (v2)
+
+3-v1 prints - `Hello from Lambda`
+4-v2 prints - `Hello from Lambda-v2`
+
+Alias DEV is set with following settings
+
+4 - 50%
+3 - 50%
+
+Now when you invoke lambda function using alias 'dev' you will see traffic shifting across two versions. 
+
+
+
 # Best Practices
 ## Function Code
 **Separate the Lambda handler (entry point) from your core logic.**
