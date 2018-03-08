@@ -174,7 +174,7 @@ Use simpler IoC framework (Dagger ) instead of Spring
 
  On Windows 10 [ https://store.docker.com/editions/community/docker-ce-desktop-windows]( https://store.docker.com/editions/community/docker-ce-desktop-windows)
 
-I don't have Windows 10 and will skip this.
+I don't have Windows 10 and will skip this for time being.
 
-# Using Lambda function from console
+
 
