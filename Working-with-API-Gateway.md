@@ -20,7 +20,24 @@
 
 # Lab - Integrating AWS Lambda function with API Gateway
 1) Create a lambda function.
-2) API Gateway passes the input to the Lambda function from the client as the integration request body. 
+[https://github.com/amod-kadam-cm/aws/blob/master/lambda/authenticate.js](https://github.com/amod-kadam-cm/aws/blob/master/lambda/authenticate.js)
+2) Create API gateway 'DemoRequestValidator' as a new API.
+3) Create a GET method in API gateway with LambdaIntegration
+* Configure so as to integrate with Lambda function.
+* Configure URL Query Parameters for loginName and password
+* Configure header parameter for 'country'
+
+4) Configure POST method in API gateway with LambdIntegraion
+* Configure model loginModel
+* Configure Integration Request to read values from request and transform it for Lambda function.
+
+`{`
+  `"loginName" : "$input.path('logiName')",`
+  `"password" :  "$input.path('password')"`
+`}`
+
+
+ 
 
 We will use 'authenticate' lambda function and will understand various features used with it.
 
