@@ -18,9 +18,12 @@
 * Private Integration
 * Integration with AWS services
 
-### Lab - Integrating AWS Lambda function with API Gateway
+# Lab - Integrating AWS Lambda function with API Gateway
 1) Create a lambda function.
 2) API Gateway passes the input to the Lambda function from the client as the integration request body. 
+
+We will use 'authenticate' lambda function and will understand various features used with it.
+
 
 ### Lab - Getting started with HTTP Integration
 * Understand Using Any Method 
