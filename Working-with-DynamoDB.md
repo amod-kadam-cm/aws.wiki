@@ -47,6 +47,8 @@ Download the sample movies database file from
 * Setup Access Keys and Secret keys
 * Setup Node.js and AWS SDK 
 
+# Lab - Using JAVA with DynamoDB
+
 # Capacity Units (CU)
 * User Provides the values so that DynamoDB service can provision necessary resources 
 ## Read Capacity Units (RCU)
