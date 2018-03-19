@@ -23,6 +23,16 @@
 Setup dynamoDB locally using the instructions provided at 
 
 [https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.html](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.html)
+And run following command 
+
+java -Djava.library.path=./DynamoDBLocal_lib -jar DynamoDBLocal.jar -sharedDb
+
+To run on different port 
+
+java -Djava.library.path=./DynamoDBLocal_lib -jar DynamoDBLocal.jar -sharedDb -port 9000 
+
+Access the dynamodb shell as  http://localhost:8000/shell/
+
 
 
 # Lab - Create your first DynamoDB Table and Query it
