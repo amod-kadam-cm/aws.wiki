@@ -18,6 +18,13 @@
 # Comparing RDBMS and NoSQL
 [SQL or NoSQL ?](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/SQLtoNoSQL.html)
 
+# Lab - Setup DynamoDB locally
+
+Setup dynamoDB locally using the instructions provided at 
+
+[https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.html](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.html)
+
+
 # Lab - Create your first DynamoDB Table and Query it
 * How to create table , Insert record, Query table, delete record 
 [Getting Started Tutorial with DynamoDB](https://aws.amazon.com/getting-started/tutorials/create-nosql-table/)
