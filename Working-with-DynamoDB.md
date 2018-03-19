@@ -29,9 +29,9 @@ And run following command
 
 To run on different port 
 
-`java -Djava.library.path=./DynamoDBLocal_lib -jar DynamoDBLocal.jar -sharedDb -port 9000 `
+`java -Djava.library.path=./DynamoDBLocal_lib -jar DynamoDBLocal.jar -sharedDb -port 9000`
 
-Access the dynamodb shell as ` http://localhost:8000/shell/`
+Access the dynamodb shell as `http://localhost:8000/shell/`
 
 Various options for dynamo db local is explained at the link provide at 
 [https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.html](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.html)
