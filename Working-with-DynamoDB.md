@@ -104,3 +104,9 @@ User ID, where the application has many users  - Good
 [https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Streams.Lambda.Tutorial.html](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Streams.Lambda.Tutorial.html)
 
 
+# FAQ
+
+## Are the table names case sensitive ?
+Yes 
+
+
