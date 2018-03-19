@@ -49,6 +49,11 @@ Download the sample movies database file from
 
 # Lab - Using JAVA with DynamoDB
 
+We will follow the examples provided at 
+
+https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GettingStarted.Java.html
+
+
 # Capacity Units (CU)
 * User Provides the values so that DynamoDB service can provision necessary resources 
 ## Read Capacity Units (RCU)
