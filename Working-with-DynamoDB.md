@@ -33,6 +33,9 @@ To run on different port
 
 Access the dynamodb shell as ` http://localhost:8000/shell/`
 
+Various options for dynamo db local is explained at the link provide at 
+[https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.html](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.html)
+
 
 
 # Lab - Create your first DynamoDB Table and Query it
