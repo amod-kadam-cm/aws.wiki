@@ -36,6 +36,14 @@ Access the dynamodb shell as `http://localhost:8000/shell/`
 Various options for dynamo db local is explained at the link provide at 
 [https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.html](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.html)
 
+# Java - CRUD operations on movies 
+## Using Document API
+1. Create table 'movies'
+2. Load data from json files to 'movies'
+3. Insert record in the movies with 'year=2011' and 'Don2' - Refer `MoviesItemOps01.java`
+4. Read record from the movies Refer `MoviesItemOps02.java`
+5. Update record - add `music_by` field with values as `Shankar-Ehsaan-Loy`
+
 
 
 # Lab - Create your first DynamoDB Table and Query it
