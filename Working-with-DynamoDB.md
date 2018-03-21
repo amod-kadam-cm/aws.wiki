@@ -38,6 +38,7 @@ Various options for dynamo db local is explained at the link provide at
 
 # Java - CRUD operations on movies 
 ## Using Document API
+Our example is based on `[https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GettingStarted.Java.html](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GettingStarted.Java.html)`
 1. Create table 'movies'
 2. Load data from json files to 'movies'
 3. Insert record in the movies with 'year=2011' and 'Don2' - Refer `MoviesItemOps01.java`
