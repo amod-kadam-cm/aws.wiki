@@ -46,6 +46,7 @@ Our example is based on `[https://docs.aws.amazon.com/amazondynamodb/latest/deve
 5. Update record - add `music_by` field with values as `Shankar-Ehsaan-Loy`
 6. Query record 
 7. Scan table 
+8. Create GSI - Refer `MoviesGSIIndex.java`. As soon as the index is created you will notice that `ItemCount=1`. This is because index is maintained automatically by DynamoDB in sync with underlying table.  This particular example also demonstrates 'sparse index' feature of DynamoDB. Though there are 4613 items in the table. GSI has only 1 itemcount as the index is only on the attribute 'language' which does not exist for 4612 records.
 
 
 # Lab - Create your first DynamoDB Table and Query it
