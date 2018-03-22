@@ -44,7 +44,8 @@ Our example is based on `[https://docs.aws.amazon.com/amazondynamodb/latest/deve
 3. Insert record in the movies with 'year=2011' and 'Don2' - Refer `MoviesItemOps01.java`
 4. Read record from the movies Refer `MoviesItemOps02.java`
 5. Update record - add `music_by` field with values as `Shankar-Ehsaan-Loy`
-
+6. Query record 
+7. Scan table 
 
 
 # Lab - Create your first DynamoDB Table and Query it
@@ -117,5 +118,8 @@ User ID, where the application has many users  - Good
 
 ## Are the table names case sensitive ?
 Yes 
+
+# References and Links
+DynamoDB Document API - [https://docs.aws.amazon.com/AWSJavaSDK/latest/javadoc/com/amazonaws/services/dynamodbv2/document/DynamoDB.html](https://docs.aws.amazon.com/AWSJavaSDK/latest/javadoc/com/amazonaws/services/dynamodbv2/document/DynamoDB.html)
 
 
