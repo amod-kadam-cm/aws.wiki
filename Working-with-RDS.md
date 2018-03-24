@@ -1,5 +1,7 @@
 # Lab - Create Aurora Cluster
 
+Based on  [https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Aurora.CreateInstance.html#Aurora.CreateInstance.Console](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Aurora.CreateInstance.html#Aurora.CreateInstance.Console)
+
 ## Pre-requisites
 * VPC must be created with at least 1 subnet each  in at least two AZs
 * DB Subnet group also must be created
