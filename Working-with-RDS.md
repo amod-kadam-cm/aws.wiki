@@ -2,7 +2,14 @@
 
 ## Pre-requisites
 * VPC must be created with at least 1 subnet each  in at least two AZs
-* DB Subnet group also must be creted
+* DB Subnet group also must be created
+
+Specify the values 
+instance :cminstance
+cluster:cmcluster
+databasename :cmdb
+database port : 3306
+
 
 # FAQ
 What is an example of options group ?
