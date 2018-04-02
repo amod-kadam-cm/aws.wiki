@@ -11,4 +11,6 @@ Transfer acceleration is enabled for https://s3.console.aws.amazon.com/s3/ `akmy
 
 ## Lab - Using S3 endpoint for website configuration
 
+The following domain is configured to be served from S3. 
+
 s3.cloudmanthan.info 
