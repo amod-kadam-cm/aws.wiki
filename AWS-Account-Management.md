@@ -37,6 +37,6 @@
 ![https://github.com/amod-kadam-cm/aws/blob/master/images/enable_disable_scp.png](https://github.com/amod-kadam-cm/aws/blob/master/images/enable_disable_scp.png)
 
 # Questions
-Do we need credit card for creating account through Organizations ?
+**Do we need credit card for creating account through Organizations ?**
 
 When you create an account in an organization using the AWS Organizations console, API, or CLI commands, the information required for the account to operate as a standalone account, such as a payment method and signing the End User Licence Agreement (EULA) is not automatically collected. 
