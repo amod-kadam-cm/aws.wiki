@@ -4,7 +4,7 @@ We are going to refer the instructions provided at
 
 [http://docs.aws.amazon.com/opsworks/latest/userguide/gettingstarted-linux.html]( http://docs.aws.amazon.com/opsworks/latest/userguide/gettingstarted-linux.html)
 
-**Points to be noted : **
+**Points to be noted :**
 
 * Layer defines the blueprint for instance based on which the instances are launched.
 
