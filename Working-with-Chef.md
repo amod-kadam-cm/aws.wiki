@@ -29,15 +29,15 @@ for downloading the respective installable.
 
 --- verify Chef DK version ----
  
-4. chef --version
+4. If it is installed correctly you should see the chef version.
 
-If it is installed correctly you should see the chef version.
+`chef --version`
 
 5. Install tree 
 
 `sudo yum install tree`
 
-6. install git
+6. Install git
 
 `sudo yum install git`
 
