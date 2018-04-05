@@ -63,5 +63,18 @@ We need to note following points.
 
 Order of execution 
 
-After this lab we will move to Cookbook lab,
+After this lab we will move to Cookbook lab.
+
+# Lab - Using Cookbook
+We will be following instructions provided at 
+[ https://learn.chef.io/modules/learn-the-basics/rhel/aws/make-your-recipe-more-manageable#/]( https://learn.chef.io/modules/learn-the-basics/rhel/aws/make-your-recipe-more-manageable#/)
+
+We need to note following items.
+
+Cookbooks 
+Test and Repair Approach
+Recipe run list
+
+Having understood this we will now move to what AWS Offers in addition to Chef support.
+
 
