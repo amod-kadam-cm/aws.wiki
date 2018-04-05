@@ -58,6 +58,7 @@ After we understood the Chef basic concept we will understand how to use ‘pack
 # Lab - Configure Package and Service
 
 [https://learn.chef.io/modules/learn-the-basics/rhel/aws/configure-a-package-and-service#/](https://learn.chef.io/modules/learn-the-basics/rhel/aws/configure-a-package-and-service#/)
+
 We need to note following points.
 
 Order of execution 
