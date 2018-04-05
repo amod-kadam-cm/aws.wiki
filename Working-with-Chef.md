@@ -20,6 +20,7 @@ for downloading the respective installable.
 2. Run the installable 
 
 --replace rpm filename with correct file so as to install chefdk
+
 `sudo rpm -ivh chefdk-0.11.2-1.el7.x86_64.rpm `
 
 3. Verify the installation by typing 
