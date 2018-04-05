@@ -26,10 +26,10 @@ for downloading the respective installable.
 3. Verify the installation by typing 
 
 `chef verify`
-
---- verify Chef DK version ----
  
-4. If it is installed correctly you should see the chef version.
+4. verify Chef DK version
+
+If it is installed correctly you should see the chef version.
 
 `chef --version`
 
