@@ -27,7 +27,7 @@ for downloading the respective installable.
 
 `chef verify`
  
-4. verify Chef DK version
+4. Verify Chef DK version
 
 If it is installed correctly you should see the chef version.
 
@@ -40,4 +40,18 @@ If it is installed correctly you should see the chef version.
 6. Install git
 
 `sudo yum install git`
+
+
+# Lab - Configure Resource
+
+We will be running the commands provided at link on ec2 server. 
+
+Note the following features such as 
+* Creating a file 
+* NOT CREATING  A FILE IF IT ALREADY EXISTS (Configuration is ensured)
+* UPDATING the content outside
+* Ensuring that Chef maintains the content
+[https://learn.chef.io/modules/learn-the-basics/rhel/aws/configure-a-resource#/](https://learn.chef.io/modules/learn-the-basics/rhel/aws/configure-a-resource#/)
+
+After we understood the Chef basic concept we will understand how to use ‘package’  and ‘service’ resource.
 
