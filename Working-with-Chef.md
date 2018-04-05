@@ -55,3 +55,12 @@ Note the following features such as
 
 After we understood the Chef basic concept we will understand how to use ‘package’  and ‘service’ resource.
 
+# Lab - Configure Package and Service
+
+[https://learn.chef.io/modules/learn-the-basics/rhel/aws/configure-a-package-and-service#/](https://learn.chef.io/modules/learn-the-basics/rhel/aws/configure-a-package-and-service#/)
+We need to note following points.
+
+Order of execution 
+
+After this lab we will move to Cookbook lab,
+
