@@ -7,6 +7,8 @@ We are going to refer the instructions provided at
 **Points to be noted :**
 
 * Layer defines the blueprint for instance based on which the instances are launched.
+* We will use **Amazon Linux AMI ** instead of Ubuntu.
+* Choose the repository type to be `s3 archive`
 
 * If you are not able to browse to the application via browser then please check the security group of the launched ec2 instance
 
