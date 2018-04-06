@@ -14,3 +14,9 @@ Transfer acceleration is enabled for https://s3.console.aws.amazon.com/s3/ `akmy
 The following domain is configured to be served from S3. 
 
 s3.cloudmanthan.info 
+
+# Note(s)
+
+* Object can be made public individually. 
+* Object1 can be made public and Object2 can be still be private.
+* If entire bucket is made public all objects within bucket will be public.
