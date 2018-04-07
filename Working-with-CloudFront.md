@@ -4,9 +4,15 @@ Follow the instructions provided at [https://docs.aws.amazon.com/AmazonCloudFron
 
 # Lab - Serving Private Content
 
-Example : 
+**Example 1 : Default configuration**
+[http://d2nclhk5vlo5tv.cloudfront.net/images/elephent_head_mahabaleshwar.jpg](http://d2nclhk5vlo5tv.cloudfront.net/images/elephent_head_mahabaleshwar.jpg)
 
-URL is configured to be used only with signed URLS [http://d2nclhk5vlo5tv.cloudfront.net/elephent_head_mahabaleshwar.jpg](http://d2nclhk5vlo5tv.cloudfront.net/elephent_head_mahabaleshwar.jpg)
+**Example 2: Signed URL configuration**
+
+URL is configured to be used only with signed URLS [http://d2nclhk5vlo5tv.cloudfront.net/elephent_head_mahabaleshwar.jpg]
+(http://d2nclhk5vlo5tv.cloudfront.net/elephent_head_mahabaleshwar.jpg)
+
+
 ## Lab - Creating Signed URLs
 
 Utility class for generating pre-signed URLs for serving private CloudFront content. All dates must be in UTC. Use Calendar to set the timezone specifically before converting to a Date object, or else use DateUtils to turn a UTC date String into a Date object.
