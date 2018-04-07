@@ -12,6 +12,16 @@ Follow the instructions provided at [https://docs.aws.amazon.com/AmazonCloudFron
 URL is configured to be used only with signed URLS [http://d2nclhk5vlo5tv.cloudfront.net/elephent_head_mahabaleshwar.jpg]
 (http://d2nclhk5vlo5tv.cloudfront.net/elephent_head_mahabaleshwar.jpg)
 
+**Example 3: CDN Only Configuration**
+
+`http://d2nclhk5vlo5tv.cloudfront.net/imagescdnonly/madhur_coloring.jpg`
+
+However it cannot be accessed using S3 URL
+
+`https://s3.amazonaws.com/temp.amod.kadam.vz/imagescdnonly/madhur_coloring.jpg`
+
+This configuration is done using Cloud Front Origin Access Identity
+
 
 ## Lab - Creating Signed URLs
 
