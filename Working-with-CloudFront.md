@@ -22,6 +22,9 @@ However it cannot be accessed using S3 URL
 
 This configuration is done using Cloud Front Origin Access Identity
 
+# Lab - Customizing Error Pages
+
+The following link displays custom error response page - [http://cloudmanthan.info/indx.html](http://cloudmanthan.info/indx.html)
 
 ## Lab - Creating Signed URLs
 
