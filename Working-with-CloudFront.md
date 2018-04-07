@@ -4,6 +4,40 @@ Follow the instructions provided at [https://docs.aws.amazon.com/AmazonCloudFron
 
 # Lab - Serving Private Content
 
+Example : 
+
+URL is configured to be used only with signed URLS [http://d2nclhk5vlo5tv.cloudfront.net/elephent_head_mahabaleshwar.jpg](http://d2nclhk5vlo5tv.cloudfront.net/elephent_head_mahabaleshwar.jpg)
+## Lab - Creating Signed URLs
+
+Utility class for generating pre-signed URLs for serving private CloudFront content. All dates must be in UTC. Use Calendar to set the timezone specifically before converting to a Date object, or else use DateUtils to turn a UTC date String into a Date object.
+
+` Protocol protocol = Protocol.http;`
+
+ `String distributionDomain = "d1b2c3a4g5h6.cloudfront.net";`
+
+ `File privateKeyFile = new File("/path/to/cfcurlCloud/rsa-private-key.pem");`
+
+ `String s3ObjectKey = "a/b/images.jpeg";`
+
+ `String keyPairId = "APKAJCEOKRHC3XIVU5NA";`
+
+ `Date dateLessThan = DateUtils.parseISO8601Date("2012-11-14T22:20:00.000Z");`
+
+ `Date dateGreaterThan = DateUtils.parseISO8601Date("2011-11-14T22:20:00.000Z");`
+
+ `String ipRange = "192.168.0.1/24";`
+
+ `String url1 = CloudFrontUrlSigner.getSignedURLWithCannedPolicy(`
+              `protocol, distributionDomain, privateKeyFile,`
+              `s3ObjectKey, keyPairId, dateLessThan);`
+
+ `String url2 = CloudFrontUrlSigner.getSignedURLWithCustomPolicy(`
+              `protocol, distributionDomain, privateKeyFile,`
+              `s3ObjectKey, keyPairId, dateLessThan,`
+              `dateGreaterThan, ipRange);`
+
+Refer documentation [https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-trusted-signers.html](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-trusted-signers.html)
+
 # Cookie Support
 
 You can now customize or personalize the dynamic content that you deliver to your users. You can now tell CloudFront to forward some or all of the HTTP cookies that it receives as part of a request to your custom origin server. Once you have done this for a particular distribution, CloudFront will use the forwarded cookie values as part of the key that it uses to identify a unique object in its cache.
