@@ -39,5 +39,5 @@ No.
 **Is it possible to delete user from UserPool ?**
 Yes. 
 
-For this user have to be 'disabled' and then DELETE option is provided in AWS console. 
+For this user have to be 'disabled' first and then DELETE option is provided in AWS console. 
 Refer [https://github.com/aws/aws-amplify/issues/469](https://github.com/aws/aws-amplify/issues/469) for further details.
