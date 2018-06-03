@@ -8,13 +8,15 @@
 * Securing _application_id_  and _secret_ is developer's responsibilty
 * User pool can have multiple applications
 
+# User
 # Managing Users
 
 **User Confirmation Flow**
 
 ![https://docs.aws.amazon.com/cognito/latest/developerguide/images/amazon-cognito-sign-in-confirm-user.png](https://docs.aws.amazon.com/cognito/latest/developerguide/images/amazon-cognito-sign-in-confirm-user.png)
 
-
+**Key Capabilities**
+* User - create user, search user, disable user, delete user
 
 **Using Java API**
 
