@@ -15,6 +15,11 @@
 
 
 # FAQ
+**If user is not confirmed ? Can that user sign in ?**
+No.
+
+
+
 **Is it possible to delete user from UserPool ?**
 Yes. 
 
