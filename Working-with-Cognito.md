@@ -1,4 +1,13 @@
-**Key Concepts**
+# Key Concepts
+## User
+
+* User - create user, search user, disable user, delete user , 
+
+## Group
+* Groups is assigned a Role
+* Group have precedence value
+* User can be part of multiple groups at the same time
+
 
 **App**
 * An app is an entity within user pool 
@@ -8,15 +17,12 @@
 * Securing _application_id_  and _secret_ is developer's responsibilty
 * User pool can have multiple applications
 
-# User
 # Managing Users
 
 **User Confirmation Flow**
 
 ![https://docs.aws.amazon.com/cognito/latest/developerguide/images/amazon-cognito-sign-in-confirm-user.png](https://docs.aws.amazon.com/cognito/latest/developerguide/images/amazon-cognito-sign-in-confirm-user.png)
 
-**Key Capabilities**
-* User - create user, search user, disable user, delete user
 
 **Using Java API**
 
