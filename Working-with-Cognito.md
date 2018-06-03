@@ -40,7 +40,11 @@ In this we will be doing following.
 3) Confirm user
 4) Sign-in
 
-# Lab - Using Hosted UI 
+## Lab - Using Hosted UI 
+
+## Lab - Using Identity Pool to provide access to AWS Resources
+
+## Lab - Using Cognito with Google Id
 
 
 # FAQ
