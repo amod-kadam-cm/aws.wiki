@@ -1,3 +1,13 @@
+**Key Concepts**
+
+**App**
+* An app is an entity within user pool 
+* App has a permission to call unauthenticated APIs (e.g. APIs to Register, Sign In , Forgot Password )
+* Each App has an _application id_ and _optional secret_
+* Any user with application_id can invoke unauthenticated APIS.
+* Securing _application_id_  and _secret_ is developer's responsibilty
+* User pool can have multiple applications
+
 **Using Java API**
 
 * Cognito provides services which can be invoked without any authentication.
