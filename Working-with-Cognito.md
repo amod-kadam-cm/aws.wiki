@@ -40,6 +40,9 @@ In this we will be doing following.
 3) Confirm user
 4) Sign-in
 
+# Lab - Using Hosted UI 
+
+
 # FAQ
 **If user is not confirmed ? Can that user sign in ?**
 No.
