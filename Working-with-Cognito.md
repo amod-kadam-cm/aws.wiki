@@ -1,7 +1,7 @@
 # Key Concepts
 ## User
 
-* User - create user, search user, disable user, delete user , 
+* User - create user, search user, disable user, delete user , import users
 
 ## Group
 * Groups is assigned a Role
