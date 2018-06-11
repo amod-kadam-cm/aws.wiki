@@ -61,4 +61,15 @@ Refer [https://github.com/aws/aws-amplify/issues/469](https://github.com/aws/aws
 
 # FAQ
 **Comparing OpenId, OAuth2**
+**OpenID **
+* earlier protocol 
+* limited to 'authentication'
+
+OAuth2
+* extended to 'Authrorization'
+* Third Party (Relying Party) can request data such as email,first name , last name , occupation based on user's consent
+
+
+
+
 Please refer URL for quick comparison - [https://www.youtube.com/watch?v=1M6gqoGiO2s](https://www.youtube.com/watch?v=1M6gqoGiO2s)
