@@ -61,14 +61,16 @@ Refer [https://github.com/aws/aws-amplify/issues/469](https://github.com/aws/aws
 
 # FAQ
 **Comparing OpenId, OAuth2**
+
+* Allows user to use logins from google, amazon , facebook , twitter and so on 
+
 **OpenID **
 * earlier protocol 
 * limited to 'authentication'
 
 OAuth2
-* extended to 'Authrorization'
+* Extended to 'Authrorization'
 * Third Party (Relying Party) can request data such as email,first name , last name , occupation based on user's consent
-
 
 
 
