@@ -58,3 +58,7 @@ Yes.
 
 For this user have to be 'disabled' first and then DELETE option is provided in AWS console. 
 Refer [https://github.com/aws/aws-amplify/issues/469](https://github.com/aws/aws-amplify/issues/469) for further details.
+
+# FAQ
+**Comparing OpenId, OAuth2**
+Please refer URL for quick comparison - [https://www.youtube.com/watch?v=1M6gqoGiO2s](https://www.youtube.com/watch?v=1M6gqoGiO2s)
