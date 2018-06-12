@@ -39,14 +39,17 @@ In this we will be doing following.
 1) Create user pool
 2) Create application 
 3) Configure Application
-4) Sign-up as a user 
+4) Sign-up as a user and verify user
 5) Sign-in 
 
+**Step 1 - Create User Pool**
 
+For creating user pool we follow the instructions provided at [https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pool-as-user-directory.html](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pool-as-user-directory.html)
 
-User using self-sign (user can be created from AWS console, CLI or imported as well)
-3) Confirm user
-4) Sign-in
+Step 2 - Create and Configure application
+Follow the instructions provided at 
+
+[https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-configuring-app-integration.html](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-configuring-app-integration.html)
 
 ## Lab - Using Hosted UI 
 
