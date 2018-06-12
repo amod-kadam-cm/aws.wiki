@@ -99,5 +99,12 @@ Please refer URL for quick comparison - [https://www.youtube.com/watch?v=1M6gqoG
 
 **Comparing Authentication and Authorization Protocols**
 
-Refer [https://www.youtube.com/watch?v=ZwYlPPN3ZrE](https://www.youtube.com/watch?v=ZwYlPPN3ZrE)
+**SAML/Shibboleth**
+
+* Security Assertion Markup Language
+* Created in 2001
+* High level protocol for "exchanging security assertions"
+
+
+Refer [https://www.youtube.com/watch?v=ZwYlPPN3ZrE](https://www.youtube.com/watch?v=ZwYlPPN3ZrE) for further details
 
