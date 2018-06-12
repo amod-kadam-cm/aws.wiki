@@ -30,13 +30,21 @@
 * SDK provides classes such as 'AnonymousAWSCredentials' to work with Cognito API 
 
 # Labs
-## Lab - Using Cognito
+## Lab - Using Cognito with Sign-up and Sign-in Page and Hosted UI
+
 We will demonstrate how to use Cognito User Pool for registering user (signup), verify email of the user, sign in flow.
 
 In this we will be doing following.
 
 1) Create user pool
-2) Create User using self-sign (user can be created from AWS console, CLI or imported as well)
+2) Create application 
+3) Configure Application
+4) Sign-up as a user 
+5) Sign-in 
+
+
+
+User using self-sign (user can be created from AWS console, CLI or imported as well)
 3) Confirm user
 4) Sign-in
 
