@@ -115,7 +115,16 @@ OpenId
 
 **OAuth/OAuth2**
 * An _authorization protocol_ designed for API access
+* Not authentication protocol
 * Allows unattended access without authentication
+* Not compatible
+* Vague Implementation
+
+**OAuth2 + OpenID Connect**
+* Best parts of OpenID on OAuth2
+* OAuth flows
+* Standardized
+
 
 
 
