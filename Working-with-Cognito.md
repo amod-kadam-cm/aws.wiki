@@ -104,6 +104,19 @@ Please refer URL for quick comparison - [https://www.youtube.com/watch?v=1M6gqoG
 * Security Assertion Markup Language
 * Created in 2001
 * High level protocol for "exchanging security assertions"
+* Complicated = difficult to implement
+* Shibboleth - Java Implementation of SAML
+
+OpenId
+* Open Source Authentication protocol
+* Created in 2005
+* De-centralized = trust issues
+* Discovery Prtocol
+
+**OAuth/OAuth2**
+* An _authorization protocol_ designed for API access
+* Allows unattended access without authentication
+
 
 
 Refer [https://www.youtube.com/watch?v=ZwYlPPN3ZrE](https://www.youtube.com/watch?v=ZwYlPPN3ZrE) for further details
