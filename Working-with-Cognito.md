@@ -63,7 +63,13 @@ To view the sign-in page modify the following URL accordingly (uses response_typ
 https://www.example.com/#id_token=123456789tokens123456789&expires_in=3600&token_type=Bearer  
 
 
-## Lab - Using Hosted UI 
+## Lab - Using Amazon Login 
+
+Follow the steps provided at [https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-configuring-federation-with-social-idp.html](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-configuring-federation-with-social-idp.html)
+
+In this case use Login with Amazon API.
+
+
 
 ## Lab - Using Identity Pool to provide access to AWS Resources
 
