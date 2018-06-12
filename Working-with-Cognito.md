@@ -95,6 +95,9 @@ OAuth2
 * Extended to 'Authrorization'
 * Third Party (Relying Party) can request data such as email,first name , last name , occupation based on user's consent
 
-
-
 Please refer URL for quick comparison - [https://www.youtube.com/watch?v=1M6gqoGiO2s](https://www.youtube.com/watch?v=1M6gqoGiO2s)
+
+**Comparing Authentication and Authorization Protocols**
+
+Refer [https://www.youtube.com/watch?v=ZwYlPPN3ZrE](https://www.youtube.com/watch?v=ZwYlPPN3ZrE)
+
