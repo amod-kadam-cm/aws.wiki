@@ -46,10 +46,13 @@ In this we will be doing following.
 
 For creating user pool we follow the instructions provided at [https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pool-as-user-directory.html](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pool-as-user-directory.html)
 
-Step 2 - Create and Configure application
+**Step 2 - Create and Configure application**
+
 Follow the instructions provided at 
 
 [https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-configuring-app-integration.html](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-configuring-app-integration.html)
+
+On Step 12 choose 'Allowed OAuth Scopes of (phone no, email , openid)
 
 ## Lab - Using Hosted UI 
 
