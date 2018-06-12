@@ -54,6 +54,15 @@ Follow the instructions provided at
 
 On Step 12 choose 'Allowed OAuth Scopes of (phone no, email , openid)
 
+To view the sign-in page modify the following URL accordingly.
+
+[https://your_domain/login?response_type=code&client_id=your_app_client_id&redirect_uri=your_callback_url](https://your_domain/login?response_type=code&client_id=your_app_client_id&redirect_uri=your_callback_url)
+
+To view the sign-in page modify the following URL accordingly (uses response_type=JWT)
+
+https://www.example.com/#id_token=123456789tokens123456789&expires_in=3600&token_type=Bearer  
+
+
 ## Lab - Using Hosted UI 
 
 ## Lab - Using Identity Pool to provide access to AWS Resources
