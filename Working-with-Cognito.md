@@ -24,10 +24,13 @@
 ![https://docs.aws.amazon.com/cognito/latest/developerguide/images/amazon-cognito-sign-in-confirm-user.png](https://docs.aws.amazon.com/cognito/latest/developerguide/images/amazon-cognito-sign-in-confirm-user.png)
 
 
-**Using Java API**
+**Using Java API with Cognito **
+
+[https://github.com/aws-samples/aws-cognito-java-desktop-app](https://github.com/aws-samples/aws-cognito-java-desktop-app)
 
 * Cognito provides services which can be invoked without any authentication.
 * SDK provides classes such as 'AnonymousAWSCredentials' to work with Cognito API 
+
 
 # Labs
 ## Lab - Using Cognito with Sign-up and Sign-in Page and Hosted UI
@@ -70,10 +73,9 @@ Follow the steps provided at [https://docs.aws.amazon.com/cognito/latest/develop
 In this case use Login with Amazon API.
 
 
-
 ## Lab - Using Identity Pool to provide access to AWS Resources
 
-## Lab - Using Cognito with Google Id
+
 
 
 # FAQ
