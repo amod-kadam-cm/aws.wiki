@@ -24,7 +24,7 @@
 ![https://docs.aws.amazon.com/cognito/latest/developerguide/images/amazon-cognito-sign-in-confirm-user.png](https://docs.aws.amazon.com/cognito/latest/developerguide/images/amazon-cognito-sign-in-confirm-user.png)
 
 
-**Using Java API with Cognito **
+**Using Java API with Cognito**
 
 [https://github.com/aws-samples/aws-cognito-java-desktop-app](https://github.com/aws-samples/aws-cognito-java-desktop-app)
 
