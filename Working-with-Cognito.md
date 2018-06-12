@@ -132,7 +132,11 @@ OpenId
 * Standardized
 
 
-
-
 Refer [https://www.youtube.com/watch?v=ZwYlPPN3ZrE](https://www.youtube.com/watch?v=ZwYlPPN3ZrE) for further details
+
+**What are OAuth flows and when to use which one ?**
+
+Refer [https://www.digitalocean.com/community/tutorials/an-introduction-to-oauth-2] (https://www.digitalocean.com/community/tutorials/an-introduction-to-oauth-2) for details
+
+
 
