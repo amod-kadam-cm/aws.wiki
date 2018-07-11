@@ -9,6 +9,12 @@
 
 `sudo yum install java-1.8.0-openjdk-devel`
 
+## Setup MySQL
+
+
+
+
+
 # FAQ
 
 ### What are Dedicated Instances and the use case for the same ?
