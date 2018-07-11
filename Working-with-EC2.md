@@ -1,12 +1,15 @@
-# FAQ
 
 ## Setup Tomcat9
 
+`wget http://www-eu.apache.org/dist/tomcat/tomcat-9/v9.0.10/bin/apache-tom cat-9.0.10.tar.gz`
 
-wget http://www-eu.apache.org/dist/tomcat/tomcat-9/v9.0.10/bin/apache-tom cat-9.0.10.tar.gz
+`tar -xvf apache-tomcat-9.0.10.tar.gz`
 
-tar -xvf apache-tomcat-9.0.10.tar.gz
+## Setup JAVA 
 
+`sudo yum install java-1.8.0-openjdk-devel`
+
+# FAQ
 
 ### What are Dedicated Instances and the use case for the same ?
 * Dedicated instances ensure your instances are running on hardware dedicated to you. i.e. NO OTHER CUSTOMER WILL BE ABLE TO SHARE THE UNDERLYING HARDWARE
