@@ -21,24 +21,26 @@ http://<34.200.230.154>:8080/com.cloudmanthan.jersey.auth/loginjsp.html
 
 `sudo rpm -ivh mysql-community-release-el7-5.noarch.rpm`
 
-`yum update`
+`sudo yum update`
 
-However there is an issue that your DB server is not running in PUBLIC subnet and cannot route traffic to Internet. For this we need to add NAT gateway.
 
-sudo yum install mysql-server
-sudo systemctl start mysqld
+`sudo yum install mysql-server`
 
-Start mysql server : sudo service mysqld start
+`sudo systemctl start mysqld`
 
-Connect to mysql : mysql -u root 
+ `sudo service mysqld start`
+
+Connect to mysql : 
+`mysql -u root `
+
 (no pass for first connect)
 
 Create database 
-CREATE database cmtraining
+`CREATE database cmtraining`
 
 Switch to created database
 
-USE cmtraining
+`USE cmtraining`
 
 Create Table
 
@@ -50,14 +52,12 @@ Create Table
 	`leaves VARCHAR(20)`
 `) ENGINE=InnoDB;`
 
-#describe table 
-desc employee
 
-Insert record into table
+Insert records into table
 
-INSERT INTO employee VALUES ('amod.kadam','password','amod','kadam','10');
+`INSERT INTO employee VALUES ('amod.kadam','password','amod','kadam','10');`
 
-INSERT INTO employee VALUES ('priyanka.chopra','password','priyanka','chopra','20');
+`INSERT INTO employee VALUES ('priyanka.chopra','password','priyanka','chopra','20');`
 
 
 Create one more table for storing ‘training’ related data.
@@ -86,19 +86,12 @@ Create new user in mysql
   `WITH GRANT OPTION;`
 
 
-We have changed the password for the provided user and will be using this username/password.
-
 `SET PASSWORD FOR  'amodkadam'@'localhost' = PASSWORD('cloudmanthan');`
 
 
 ` SET PASSWORD FOR  'amodkadam'@'%' = PASSWORD('cloudmanthan');`
 
 Set the Environment variables on Web Server
-
-Now we need to go to our web server and set appropriate environment variables for making database connection.
-
-Add following to .bash_profile
-And open another session so as that these environment variables are set.
 
 #for mysqldb
 DB_HOST=172.30.35.149
@@ -109,8 +102,6 @@ DB_PASSWORD=cloudmanthan
 
 export DB_HOST DB_PORT DB_NAME DB_USER DB_PASSWORD
 
-
-The AMI already have the above environment variables so we need to set the appropriate value for DB_HOST.
 
 export DB_HOST=10.0.19.190
 
