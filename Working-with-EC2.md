@@ -13,6 +13,8 @@
 
 https://s3.amazonaws.com/cloudmanthan.info/sysops/com.cloudmanthan.jersey.auth.war
 
+http://<34.200.230.154>:8080/com.cloudmanthan.jersey.auth/loginjsp.html
+
 ## Setup MySQL
 
 `wget http://repo.mysql.com/mysql-community-release-el7-5.noarch.rpm`
