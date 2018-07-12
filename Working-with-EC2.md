@@ -9,6 +9,10 @@
 
 `sudo yum install java-1.8.0-openjdk-devel`
 
+# Download the WAR file from s3 bucket
+
+https://s3.amazonaws.com/cloudmanthan.info/sysops/com.cloudmanthan.jersey.auth.war
+
 ## Setup MySQL
 
 `wget http://repo.mysql.com/mysql-community-release-el7-5.noarch.rpm`
