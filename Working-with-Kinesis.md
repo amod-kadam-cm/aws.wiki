@@ -124,3 +124,5 @@ Links:
 [9] KCL - Ruby: http://docs.aws.amazon.com/streams/latest/dev/kinesis-record-processor-implementation-app-ruby.html
 10 PutRecord API: http://docs.aws.amazon.com/kinesis/latest/APIReference/API_PutRecord.html
 11 Developing Amazon Kinesis Streams Producers Using the Amazon Kinesis Streams API with the AWS SDK for Java- PutRecord Example: http://docs.aws.amazon.com/streams/latest/dev/developing-producers-with-sdk.html
+
+# FAQ 
