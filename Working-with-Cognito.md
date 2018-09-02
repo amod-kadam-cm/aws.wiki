@@ -95,7 +95,7 @@ Refer [https://github.com/aws/aws-amplify/issues/469](https://github.com/aws/aws
 
 * Allows user to use logins from google, amazon , facebook , twitter and so on 
 
-**OpenID **
+**OpenID**
 * earlier protocol 
 * limited to 'authentication'
 
