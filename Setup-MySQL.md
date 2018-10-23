@@ -50,9 +50,13 @@ Create registration table by executing following command
 Create a file regappenv.list add following values in it.
 
 DB_HOST=192.168.0.2 
+
 DB_PORT=3306
+
 DB_NAME=k8sworkshop
+
 DB_USER=root
+
 DB_PASSWORD=password
 
 Then run a new web container using the above environment variables
