@@ -47,4 +47,16 @@ Create registration table by executing following command
 
 `CREATE TABLE registration (firstname varchar(50) NOT NULL, lastname varchar(50) NOT NULL)`
 
+Create a file regappenv.list add following values in it.
+
+DB_HOST=192.168.0.2 
+DB_PORT=3306
+DB_NAME=k8sworkshop
+DB_USER=root
+DB_PASSWORD=password
+
+Then run a new web container using the above environment variables
+
+`docker run -it --env-file ./regappenv.list -p 8081:8080 --name regapp amod.kadam/k8swebapp/`
+
 
